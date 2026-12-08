@@ -1,0 +1,14 @@
+Sr.no,Name,Footprint,Amt,Source,Link,Unit Price (INR),Total (INR)
+1,"Pro Micro nRF52840 (Type-C / nice!nano v2 pinout, incl. headers)",24-Pin ProMicro THT,1,Robu.in,https://robu.in/product/promicro-nrf52840-development-board/,889.00,889.00
+2,1N4148 Fast Switching Diodes (23 used + 7 spares),DO-35 Axial THT,30,Robu.in,https://robu.in/product/1n4148-1w-zener-diode-pack-of-50/,1.00,30.00
+3,Hongyan EC11H 5-Pin Vertical Rotary Encoder w/ Switch,EC11 5-Pin THT,1,Robu.in,https://robu.in/product/hongyan-ec11h-7ce20p1zd20-rotary-encoder-with-push-button-switch-vertical-plug-in-5-pin/,58.00,58.00
+4,"Potentiometer Knob Rotary Switch Cap (15mm OD, 6mm Shaft, Black)","15mm OD, 6mm Shaft",1,Robu.in,https://robu.in/product/potentiometer-knob-rotary-switch-cap-black-color-pack-of-5-pcs/,19.00,19.00
+5,MSK12C02-HB Horizontal SMD Slide Switch (SPDT) (1 used + 1 spare),SMD (SW_SPDT_PCM12),2,Robu.in,https://robu.in/product/msk12c02-hb-shou-han-horizontal-attachment-50ma-single-pole-double-throw-spdt-12v-10000-times-black-smd-slide-switches-rohs/,8.00,16.00
+6,EasyMech SS 304 M2 x 10mm CSK Philips Screws (25 pcs),M2 x 10mm,1 pack,Robu.in,https://robu.in/product/easymech-ss-304-csk-countersunk-philips-head-m2-x-10-mm-bolt-25-pcs/,69.00,69.00
+7,"3.7V 300mAh LiPo Rechargeable Battery (Pack of 2, 32x20x6mm)",2-wire leads,1 pack (2 pcs),Amazon.in,https://www.amazon.in/dp/B0CYQ6H8FW,275.00,275.00
+8,"Gateron KS-3X1 Milky Yellow Pro Linear Switches (5-Pin, 10-pack)",MX 5-Pin PCB Mount,3 packs,StacksKB.com,https://stackskb.com/store/gateron-ks-3x1p-pro-yellows/,190.00,570.00
+9,1.8mm Thick XDA Blank 108 PBT Keycaps (90x 1u),MX Stem,1 set,CuriosityCaps.in,https://curiositycaps.in/products/108-blank-thick-xda-pbt-keycaps?variant=50005998043417&country=IN&currency=INR,1299.00,1299.00
+10,"Custom Macropad PCBs (ScrappyMacro v1.0.0, Black 1.6mm, 2-layer)",Custom FR4 (5 pcs),1 order,JLCPCB.com,https://jlcpcb.com/,370.23,370.23
+11,3D Printed Case & 1.5mm Switch Plate,PLA / PETG (~60g),1 set,printing legion / self,N/A,0.00,0.00
+12,Shipping & Courier Charges (JLCPCB $9.36 + StacksKB ₹100 + Amazon ₹40),Flat Rate,1,Various,N/A,1006.33,1006.33
+13,Total,Full Project Cost,,,,,4601.56
